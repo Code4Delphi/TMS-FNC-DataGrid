@@ -18,6 +18,10 @@
 
 <img width="1936" height="1040" alt="image" src="https://github.com/user-attachments/assets/c78315f7-e977-4773-a6bd-58b203ea6672" />
 
+<img width="1936" height="1040" alt="image" src="https://github.com/user-attachments/assets/3bc72835-0d72-43e0-82fc-68d5d2a05394" />
+
+<img width="1936" height="1040" alt="image" src="https://github.com/user-attachments/assets/1c68bcd5-75b5-4588-9ce3-4e6824dd97ec" />
+
 
 ## 📞 Contatos
 [![Telegram](https://img.shields.io/badge/Telegram-Join-blue?logo=telegram)](https://t.me/Code4Delphi)
@@ -25,6 +29,6 @@
 [![Instagram](https://img.shields.io/badge/Intagram-Follow-red?logo=instagram&logoColor=pink)](https://www.instagram.com/code4delphi/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/cesar-cardoso-dev)
 [![Blog](https://img.shields.io/badge/Blog-Code4Delphi-F00?logo=delphi)](https://code4delphi.com.br/blog/)
-[![Course](https://img.shields.io/badge/Course-Delphi-F00?logo=delphi)](https://go.hotmart.com/U81331747Y?dp=1)
+[![Course](https://img.shields.io/badge/Course-Delphi-F00?logo=delphi)](https://code4delphi.github.io/ia-devs-delphi-lazarus/)
 [![E-mail](https://img.shields.io/badge/E--mail-Send-yellowgreen?logo=maildotru&logoColor=yellowgreen)](mailto:contato@code4delphi.com.br)
 
